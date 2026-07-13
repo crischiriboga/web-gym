@@ -3,70 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AC GYMNASTICS | Centro de Entrenamiento</title>
+    <title>AC GYMNASTICS | Evolución y Movimiento</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <nav class="navbar">
-        <div class="logo">AC GYMNASTICS</div>
+        <div class="logo">AC <span>GYMNASTICS</span></div>
         <ul class="nav-links">
             <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#clases">Clases</a></li>
+            <li><a href="#clases">Disciplinas</a></li>
             <li><a href="#noticias">Noticias</a></li>
             <li><a href="#contacto">Contacto</a></li>
         </ul>
         <div class="burger">
-            <div class="line1"></div>
-            <div class="line2"></div>
-            <div class="line3"></div>
+            <div class="line1"></div><div class="line2"></div><div class="line3"></div>
         </div>
     </nav>
 
     <header id="inicio" class="hero">
         <div class="hero-content">
-            <h1>DOMINA TU CUERPO</h1>
-            <p>Especialistas en gimnasia, acrobacia y readaptación física.</p>
-            <a href="#clases" class="btn">Descubre nuestros programas</a>
+            <h1>DOMINA TU <span class="highlight">CUERPO</span></h1>
+            <p>Especialistas en gimnasia, acrobacia y readaptación física de alto rendimiento.</p>
+            <div class="hero-btns">
+                <a href="#clases" class="btn btn-primary">Ver disciplinas</a>
+                <a href="#contacto" class="btn btn-secondary">Agenda una clase</a>
+            </div>
         </div>
     </header>
 
     <section id="clases" class="classes-section">
         <h2>Nuestras Disciplinas</h2>
         <div class="cards-container">
-            <div class="card card-gimnasia">
+            <div class="card">
                 <h3>Gimnasia Artística</h3>
-                <p>Desarrolla fuerza, flexibilidad y técnica con progresiones estructuradas para todos los niveles.</p>
+                <p>Progresiones técnicas estructuradas para potenciar tu fuerza y flexibilidad.</p>
             </div>
-            <div class="card card-acrobacia">
+            <div class="card">
                 <h3>Acrobacia</h3>
-                <p>Mejora tu control espacial y potencia. Entrenamiento seguro enfocado en la mecánica del movimiento.</p>
+                <p>Domina el aire con control espacial, potencia y seguridad mecánica.</p>
             </div>
-            <div class="card card-readaptacion">
+            <div class="card">
                 <h3>Readaptación Física</h3>
-                <p>Movimiento terapéutico y funcional. Prevención de lesiones y recuperación activa.</p>
+                <p>Terapia funcional enfocada en la recuperación activa y prevención de lesiones.</p>
             </div>
         </div>
     </section>
 
     <section id="noticias" class="news-section">
-        <h2>Actualidad & Blog</h2>
+        <h2>Últimas Novedades</h2>
         <div class="news-container">
             <article class="news-card">
-                <img src="https://images.unsplash.com/photo-1597452485669-2c7bb5fbf90d?auto=format&fit=crop&w=600&q=80" alt="Noticia 1">
+                <div class="news-img img1"></div>
                 <div class="news-content">
-                    <h3>Nuevos Horarios</h3>
-                    <p>A partir del próximo mes, sumamos clases nocturnas de flexibilidad.</p>
-                    <a href="#" class="read-more">Leer más</a>
+                    <h3>Temporada 2026</h3>
+                    <p>Nuevos grupos de competición ya abiertos. ¡Inscríbete ahora!</p>
+                    <a href="#" class="btn-small">Leer más</a>
                 </div>
             </article>
             <article class="news-card">
-                <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=600&q=80" alt="Noticia 2">
+                <div class="news-img img2"></div>
                 <div class="news-content">
-                    <h3>Consejos de Recuperación</h3>
-                    <p>Descubre cómo la readaptación física acelera tus resultados.</p>
-                    <a href="#" class="read-more">Leer más</a>
+                    <h3>Clínica de Acrobacia</h3>
+                    <p>Taller intensivo de técnica el próximo fin de semana.</p>
+                    <a href="#" class="btn-small">Leer más</a>
                 </div>
             </article>
         </div>
@@ -74,9 +75,9 @@
 
     <footer id="contacto">
         <div class="footer-content">
-            <h3>Únete a la academia</h3>
+            <h3>¿Listo para empezar?</h3>
             <p>📍 Valle de los Chillos | 📞 +593 123 456 789</p>
-            <p>&copy; 2026 AC GYMNASTIC. Todos los derechos reservados. Creado por Cristian Chiriboga</p>
+            <p class="copyright">&copy; 2026 AC GYMNASTIC. Desarrollado por Cristian Chiriboga</p>
         </div>
     </footer>
 
